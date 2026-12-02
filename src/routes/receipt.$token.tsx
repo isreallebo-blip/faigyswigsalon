@@ -16,7 +16,7 @@ export const Route = createFileRoute("/receipt/$token")({
     ],
   }),
   errorComponent: ({ error }) => (
-    <div className="mx-auto max-w-lg p-8 text-center text-sm text-destructive">{error.message}</div>
+    <div className="mx-auto max-w-lg p-8 text-center text-sm text-destructive">{error instanceof Error ? error.message : "Something went wrong"}</div>
   ),
   notFoundComponent: () => (
     <div className="mx-auto max-w-lg p-8 text-center text-sm text-muted-foreground">Receipt not found.</div>

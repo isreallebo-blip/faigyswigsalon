@@ -9,97 +9,71 @@
 // Additionally, you should also exclude this file from your linter and/or formatter to prevent it from being checked or modified.
 
 import { Route as rootRouteImport } from './routes/__root'
-import { Route as TermsRouteImport } from './routes/terms'
-import { Route as ResetPasswordRouteImport } from './routes/reset-password'
-import { Route as PrivacyRouteImport } from './routes/privacy'
-import { Route as PortalRouteImport } from './routes/portal'
-import { Route as McpRouteImport } from './routes/mcp'
-import { Route as LoginRouteImport } from './routes/login'
-import { Route as ForgotPasswordRouteImport } from './routes/forgot-password'
 import { Route as AuthenticatedRouteImport } from './routes/_authenticated'
-import { Route as PortalIndexRouteImport } from './routes/portal.index'
-import { Route as AuthenticatedIndexRouteImport } from './routes/_authenticated/index'
-import { Route as ReceiptTokenRouteImport } from './routes/receipt.$token'
-import { Route as PortalWigsRouteImport } from './routes/portal.wigs'
-import { Route as PortalVerifyRouteImport } from './routes/portal.verify'
-import { Route as PortalSignupRouteImport } from './routes/portal.signup'
-import { Route as PortalRepairsRouteImport } from './routes/portal.repairs'
-import { Route as PortalProfileRouteImport } from './routes/portal.profile'
-import { Route as PortalPaymentsRouteImport } from './routes/portal.payments'
-import { Route as PortalMessagesRouteImport } from './routes/portal.messages'
-import { Route as PortalLoginRouteImport } from './routes/portal.login'
-import { Route as PortalAppointmentsRouteImport } from './routes/portal.appointments'
-import { Route as AuthenticatedWorkflowsRouteImport } from './routes/_authenticated/workflows'
-import { Route as AuthenticatedVendorsRouteImport } from './routes/_authenticated/vendors'
-import { Route as AuthenticatedSettingsRouteImport } from './routes/_authenticated/settings'
-import { Route as AuthenticatedRepairsRouteImport } from './routes/_authenticated/repairs'
-import { Route as AuthenticatedProfileRouteImport } from './routes/_authenticated/profile'
-import { Route as AuthenticatedPaymentsRouteImport } from './routes/_authenticated/payments'
-import { Route as AuthenticatedInventoryRouteImport } from './routes/_authenticated/inventory'
-import { Route as AuthenticatedInboxRouteImport } from './routes/_authenticated/inbox'
-import { Route as AuthenticatedClientsRouteImport } from './routes/_authenticated/clients'
-import { Route as AuthenticatedAppointmentsRouteImport } from './routes/_authenticated/appointments'
-import { Route as Char91DotwellKnownChar93OauthProtectedResourceRouteImport } from './routes/[.well-known]/oauth-protected-resource'
+import { Route as ForgotPasswordRouteImport } from './routes/forgot-password'
+import { Route as LoginRouteImport } from './routes/login'
+import { Route as McpRouteImport } from './routes/mcp'
+import { Route as PortalRouteImport } from './routes/portal'
+import { Route as PrivacyRouteImport } from './routes/privacy'
+import { Route as ResetPasswordRouteImport } from './routes/reset-password'
+import { Route as TermsRouteImport } from './routes/terms'
 import { Route as Char91DotmcpChar93ListToolsRouteImport } from './routes/[.mcp]/list-tools'
-import { Route as AuthenticatedSettingsIndexRouteImport } from './routes/_authenticated/settings.index'
-import { Route as ApiPublicTwilioTestRouteImport } from './routes/api/public/twilio-test'
-import { Route as ApiPublicTwilioStatusRouteImport } from './routes/api/public/twilio-status'
-import { Route as ApiPublicTwilioInboundRouteImport } from './routes/api/public/twilio-inbound'
-import { Route as ApiPublicSendRemindersRouteImport } from './routes/api/public/send-reminders'
-import { Route as ApiPublicResendInboundRouteImport } from './routes/api/public/resend-inbound'
-import { Route as ApiPublicResendEventsRouteImport } from './routes/api/public/resend-events'
-import { Route as ApiPublicProcessBroadcastsRouteImport } from './routes/api/public/process-broadcasts'
-import { Route as ApiPublicConfirmEmailChangeRouteImport } from './routes/api/public/confirm-email-change'
-import { Route as ApiIntuitTokenizeCardRouteImport } from './routes/api/intuit/tokenize-card'
-import { Route as ApiIntuitRefundRouteImport } from './routes/api/intuit/refund'
-import { Route as ApiIntuitRefreshTokenRouteImport } from './routes/api/intuit/refresh-token'
-import { Route as ApiIntuitConnectRouteImport } from './routes/api/intuit/connect'
-import { Route as ApiIntuitChargeCardRouteImport } from './routes/api/intuit/charge-card'
-import { Route as ApiIntuitCallbackRouteImport } from './routes/api/intuit/callback'
-import { Route as AuthenticatedSettingsUsersRouteImport } from './routes/_authenticated/settings.users'
-import { Route as AuthenticatedSettingsSystemHealthRouteImport } from './routes/_authenticated/settings.system-health'
-import { Route as AuthenticatedSettingsQuickbooksRouteImport } from './routes/_authenticated/settings.quickbooks'
-import { Route as AuthenticatedSettingsNotificationsRouteImport } from './routes/_authenticated/settings.notifications'
-import { Route as AuthenticatedSettingsClientPortalRouteImport } from './routes/_authenticated/settings.client-portal'
-import { Route as AuthenticatedSettingsCalendarRouteImport } from './routes/_authenticated/settings.calendar'
-import { Route as AuthenticatedSettingsAuditLogRouteImport } from './routes/_authenticated/settings.audit-log'
-import { Route as AuthenticatedPaymentsIdRouteImport } from './routes/_authenticated/payments.$id'
-import { Route as AuthenticatedBroadcastsNewRouteImport } from './routes/_authenticated/broadcasts.new'
-import { Route as AuthenticatedBroadcastsIdRouteImport } from './routes/_authenticated/broadcasts.$id'
-import { Route as Char91DotmcpChar93InvokeToolToolRouteImport } from './routes/[.mcp]/invoke-tool/$tool'
+import { Route as Char91DotwellKnownChar93OauthProtectedResourceRouteImport } from './routes/[.well-known]/oauth-protected-resource'
+import { Route as AuthenticatedIndexRouteImport } from './routes/_authenticated/index'
+import { Route as AuthenticatedAppointmentsRouteImport } from './routes/_authenticated/appointments'
+import { Route as AuthenticatedClientsRouteImport } from './routes/_authenticated/clients'
+import { Route as AuthenticatedInboxRouteImport } from './routes/_authenticated/inbox'
+import { Route as AuthenticatedInventoryRouteImport } from './routes/_authenticated/inventory'
+import { Route as AuthenticatedPaymentsRouteImport } from './routes/_authenticated/payments'
+import { Route as AuthenticatedProfileRouteImport } from './routes/_authenticated/profile'
+import { Route as AuthenticatedRepairsRouteImport } from './routes/_authenticated/repairs'
+import { Route as AuthenticatedSettingsRouteImport } from './routes/_authenticated/settings'
+import { Route as AuthenticatedVendorsRouteImport } from './routes/_authenticated/vendors'
+import { Route as AuthenticatedWorkflowsRouteImport } from './routes/_authenticated/workflows'
+import { Route as PortalIndexRouteImport } from './routes/portal.index'
+import { Route as PortalAppointmentsRouteImport } from './routes/portal.appointments'
+import { Route as PortalLoginRouteImport } from './routes/portal.login'
+import { Route as PortalMessagesRouteImport } from './routes/portal.messages'
+import { Route as PortalPaymentsRouteImport } from './routes/portal.payments'
+import { Route as PortalProfileRouteImport } from './routes/portal.profile'
+import { Route as PortalRepairsRouteImport } from './routes/portal.repairs'
+import { Route as PortalSignupRouteImport } from './routes/portal.signup'
+import { Route as PortalVerifyRouteImport } from './routes/portal.verify'
+import { Route as PortalWigsRouteImport } from './routes/portal.wigs'
+import { Route as ReceiptTokenRouteImport } from './routes/receipt.$token'
 import { Route as DotlovableOauthConsentRouteImport } from './routes/[.]lovable.oauth.consent'
-import { Route as LovableEmailQueueProcessRouteImport } from './routes/lovable/email/queue/process'
-import { Route as LovableEmailAuthWebhookRouteImport } from './routes/lovable/email/auth/webhook'
+import { Route as Char91DotmcpChar93InvokeToolToolRouteImport } from './routes/[.mcp]/invoke-tool/$tool'
+import { Route as AuthenticatedBroadcastsIdRouteImport } from './routes/_authenticated/broadcasts.$id'
+import { Route as AuthenticatedBroadcastsNewRouteImport } from './routes/_authenticated/broadcasts.new'
+import { Route as AuthenticatedPaymentsIdRouteImport } from './routes/_authenticated/payments.$id'
+import { Route as AuthenticatedSettingsIndexRouteImport } from './routes/_authenticated/settings.index'
+import { Route as AuthenticatedSettingsAuditLogRouteImport } from './routes/_authenticated/settings.audit-log'
+import { Route as AuthenticatedSettingsCalendarRouteImport } from './routes/_authenticated/settings.calendar'
+import { Route as AuthenticatedSettingsClientPortalRouteImport } from './routes/_authenticated/settings.client-portal'
+import { Route as AuthenticatedSettingsNotificationsRouteImport } from './routes/_authenticated/settings.notifications'
+import { Route as AuthenticatedSettingsQuickbooksRouteImport } from './routes/_authenticated/settings.quickbooks'
+import { Route as AuthenticatedSettingsSystemHealthRouteImport } from './routes/_authenticated/settings.system-health'
+import { Route as AuthenticatedSettingsUsersRouteImport } from './routes/_authenticated/settings.users'
+import { Route as ApiIntuitCallbackRouteImport } from './routes/api/intuit/callback'
+import { Route as ApiIntuitChargeCardRouteImport } from './routes/api/intuit/charge-card'
+import { Route as ApiIntuitConnectRouteImport } from './routes/api/intuit/connect'
+import { Route as ApiIntuitRefreshTokenRouteImport } from './routes/api/intuit/refresh-token'
+import { Route as ApiIntuitRefundRouteImport } from './routes/api/intuit/refund'
+import { Route as ApiIntuitTokenizeCardRouteImport } from './routes/api/intuit/tokenize-card'
+import { Route as ApiPublicConfirmEmailChangeRouteImport } from './routes/api/public/confirm-email-change'
+import { Route as ApiPublicProcessBroadcastsRouteImport } from './routes/api/public/process-broadcasts'
+import { Route as ApiPublicResendEventsRouteImport } from './routes/api/public/resend-events'
+import { Route as ApiPublicResendInboundRouteImport } from './routes/api/public/resend-inbound'
+import { Route as ApiPublicSendRemindersRouteImport } from './routes/api/public/send-reminders'
+import { Route as ApiPublicTwilioInboundRouteImport } from './routes/api/public/twilio-inbound'
+import { Route as ApiPublicTwilioStatusRouteImport } from './routes/api/public/twilio-status'
+import { Route as ApiPublicTwilioTestRouteImport } from './routes/api/public/twilio-test'
 import { Route as LovableEmailAuthPreviewRouteImport } from './routes/lovable/email/auth/preview'
+import { Route as LovableEmailAuthWebhookRouteImport } from './routes/lovable/email/auth/webhook'
+import { Route as LovableEmailQueueProcessRouteImport } from './routes/lovable/email/queue/process'
 
-const TermsRoute = TermsRouteImport.update({
-  id: '/terms',
-  path: '/terms',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const ResetPasswordRoute = ResetPasswordRouteImport.update({
-  id: '/reset-password',
-  path: '/reset-password',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const PrivacyRoute = PrivacyRouteImport.update({
-  id: '/privacy',
-  path: '/privacy',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const PortalRoute = PortalRouteImport.update({
-  id: '/portal',
-  path: '/portal',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const McpRoute = McpRouteImport.update({
-  id: '/mcp',
-  path: '/mcp',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const LoginRoute = LoginRouteImport.update({
-  id: '/login',
-  path: '/login',
+const AuthenticatedRoute = AuthenticatedRouteImport.update({
+  id: '/_authenticated',
   getParentRoute: () => rootRouteImport,
 } as any)
 const ForgotPasswordRoute = ForgotPasswordRouteImport.update({
@@ -107,113 +81,51 @@ const ForgotPasswordRoute = ForgotPasswordRouteImport.update({
   path: '/forgot-password',
   getParentRoute: () => rootRouteImport,
 } as any)
-const AuthenticatedRoute = AuthenticatedRouteImport.update({
-  id: '/_authenticated',
+const LoginRoute = LoginRouteImport.update({
+  id: '/login',
+  path: '/login',
   getParentRoute: () => rootRouteImport,
 } as any)
-const PortalIndexRoute = PortalIndexRouteImport.update({
-  id: '/',
-  path: '/',
-  getParentRoute: () => PortalRoute,
+const McpRoute = McpRouteImport.update({
+  id: '/mcp',
+  path: '/mcp',
+  getParentRoute: () => rootRouteImport,
 } as any)
+const PortalRoute = PortalRouteImport.update({
+  id: '/portal',
+  path: '/portal',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const PrivacyRoute = PrivacyRouteImport.update({
+  id: '/privacy',
+  path: '/privacy',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ResetPasswordRoute = ResetPasswordRouteImport.update({
+  id: '/reset-password',
+  path: '/reset-password',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const TermsRoute = TermsRouteImport.update({
+  id: '/terms',
+  path: '/terms',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const Char91DotmcpChar93ListToolsRoute =
+  Char91DotmcpChar93ListToolsRouteImport.update({
+    id: '/.mcp/list-tools',
+    path: '/.mcp/list-tools',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const Char91DotwellKnownChar93OauthProtectedResourceRoute =
+  Char91DotwellKnownChar93OauthProtectedResourceRouteImport.update({
+    id: '/.well-known/oauth-protected-resource',
+    path: '/.well-known/oauth-protected-resource',
+    getParentRoute: () => rootRouteImport,
+  } as any)
 const AuthenticatedIndexRoute = AuthenticatedIndexRouteImport.update({
   id: '/',
   path: '/',
-  getParentRoute: () => AuthenticatedRoute,
-} as any)
-const ReceiptTokenRoute = ReceiptTokenRouteImport.update({
-  id: '/receipt/$token',
-  path: '/receipt/$token',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const PortalWigsRoute = PortalWigsRouteImport.update({
-  id: '/wigs',
-  path: '/wigs',
-  getParentRoute: () => PortalRoute,
-} as any)
-const PortalVerifyRoute = PortalVerifyRouteImport.update({
-  id: '/verify',
-  path: '/verify',
-  getParentRoute: () => PortalRoute,
-} as any)
-const PortalSignupRoute = PortalSignupRouteImport.update({
-  id: '/signup',
-  path: '/signup',
-  getParentRoute: () => PortalRoute,
-} as any)
-const PortalRepairsRoute = PortalRepairsRouteImport.update({
-  id: '/repairs',
-  path: '/repairs',
-  getParentRoute: () => PortalRoute,
-} as any)
-const PortalProfileRoute = PortalProfileRouteImport.update({
-  id: '/profile',
-  path: '/profile',
-  getParentRoute: () => PortalRoute,
-} as any)
-const PortalPaymentsRoute = PortalPaymentsRouteImport.update({
-  id: '/payments',
-  path: '/payments',
-  getParentRoute: () => PortalRoute,
-} as any)
-const PortalMessagesRoute = PortalMessagesRouteImport.update({
-  id: '/messages',
-  path: '/messages',
-  getParentRoute: () => PortalRoute,
-} as any)
-const PortalLoginRoute = PortalLoginRouteImport.update({
-  id: '/login',
-  path: '/login',
-  getParentRoute: () => PortalRoute,
-} as any)
-const PortalAppointmentsRoute = PortalAppointmentsRouteImport.update({
-  id: '/appointments',
-  path: '/appointments',
-  getParentRoute: () => PortalRoute,
-} as any)
-const AuthenticatedWorkflowsRoute = AuthenticatedWorkflowsRouteImport.update({
-  id: '/workflows',
-  path: '/workflows',
-  getParentRoute: () => AuthenticatedRoute,
-} as any)
-const AuthenticatedVendorsRoute = AuthenticatedVendorsRouteImport.update({
-  id: '/vendors',
-  path: '/vendors',
-  getParentRoute: () => AuthenticatedRoute,
-} as any)
-const AuthenticatedSettingsRoute = AuthenticatedSettingsRouteImport.update({
-  id: '/settings',
-  path: '/settings',
-  getParentRoute: () => AuthenticatedRoute,
-} as any)
-const AuthenticatedRepairsRoute = AuthenticatedRepairsRouteImport.update({
-  id: '/repairs',
-  path: '/repairs',
-  getParentRoute: () => AuthenticatedRoute,
-} as any)
-const AuthenticatedProfileRoute = AuthenticatedProfileRouteImport.update({
-  id: '/profile',
-  path: '/profile',
-  getParentRoute: () => AuthenticatedRoute,
-} as any)
-const AuthenticatedPaymentsRoute = AuthenticatedPaymentsRouteImport.update({
-  id: '/payments',
-  path: '/payments',
-  getParentRoute: () => AuthenticatedRoute,
-} as any)
-const AuthenticatedInventoryRoute = AuthenticatedInventoryRouteImport.update({
-  id: '/inventory',
-  path: '/inventory',
-  getParentRoute: () => AuthenticatedRoute,
-} as any)
-const AuthenticatedInboxRoute = AuthenticatedInboxRouteImport.update({
-  id: '/inbox',
-  path: '/inbox',
-  getParentRoute: () => AuthenticatedRoute,
-} as any)
-const AuthenticatedClientsRoute = AuthenticatedClientsRouteImport.update({
-  id: '/clients',
-  path: '/clients',
   getParentRoute: () => AuthenticatedRoute,
 } as any)
 const AuthenticatedAppointmentsRoute =
@@ -222,130 +134,138 @@ const AuthenticatedAppointmentsRoute =
     path: '/appointments',
     getParentRoute: () => AuthenticatedRoute,
   } as any)
-const Char91DotwellKnownChar93OauthProtectedResourceRoute =
-  Char91DotwellKnownChar93OauthProtectedResourceRouteImport.update({
-    id: '/.well-known/oauth-protected-resource',
-    path: '/.well-known/oauth-protected-resource',
+const AuthenticatedClientsRoute = AuthenticatedClientsRouteImport.update({
+  id: '/clients',
+  path: '/clients',
+  getParentRoute: () => AuthenticatedRoute,
+} as any)
+const AuthenticatedInboxRoute = AuthenticatedInboxRouteImport.update({
+  id: '/inbox',
+  path: '/inbox',
+  getParentRoute: () => AuthenticatedRoute,
+} as any)
+const AuthenticatedInventoryRoute = AuthenticatedInventoryRouteImport.update({
+  id: '/inventory',
+  path: '/inventory',
+  getParentRoute: () => AuthenticatedRoute,
+} as any)
+const AuthenticatedPaymentsRoute = AuthenticatedPaymentsRouteImport.update({
+  id: '/payments',
+  path: '/payments',
+  getParentRoute: () => AuthenticatedRoute,
+} as any)
+const AuthenticatedProfileRoute = AuthenticatedProfileRouteImport.update({
+  id: '/profile',
+  path: '/profile',
+  getParentRoute: () => AuthenticatedRoute,
+} as any)
+const AuthenticatedRepairsRoute = AuthenticatedRepairsRouteImport.update({
+  id: '/repairs',
+  path: '/repairs',
+  getParentRoute: () => AuthenticatedRoute,
+} as any)
+const AuthenticatedSettingsRoute = AuthenticatedSettingsRouteImport.update({
+  id: '/settings',
+  path: '/settings',
+  getParentRoute: () => AuthenticatedRoute,
+} as any)
+const AuthenticatedVendorsRoute = AuthenticatedVendorsRouteImport.update({
+  id: '/vendors',
+  path: '/vendors',
+  getParentRoute: () => AuthenticatedRoute,
+} as any)
+const AuthenticatedWorkflowsRoute = AuthenticatedWorkflowsRouteImport.update({
+  id: '/workflows',
+  path: '/workflows',
+  getParentRoute: () => AuthenticatedRoute,
+} as any)
+const PortalIndexRoute = PortalIndexRouteImport.update({
+  id: '/',
+  path: '/',
+  getParentRoute: () => PortalRoute,
+} as any)
+const PortalAppointmentsRoute = PortalAppointmentsRouteImport.update({
+  id: '/appointments',
+  path: '/appointments',
+  getParentRoute: () => PortalRoute,
+} as any)
+const PortalLoginRoute = PortalLoginRouteImport.update({
+  id: '/login',
+  path: '/login',
+  getParentRoute: () => PortalRoute,
+} as any)
+const PortalMessagesRoute = PortalMessagesRouteImport.update({
+  id: '/messages',
+  path: '/messages',
+  getParentRoute: () => PortalRoute,
+} as any)
+const PortalPaymentsRoute = PortalPaymentsRouteImport.update({
+  id: '/payments',
+  path: '/payments',
+  getParentRoute: () => PortalRoute,
+} as any)
+const PortalProfileRoute = PortalProfileRouteImport.update({
+  id: '/profile',
+  path: '/profile',
+  getParentRoute: () => PortalRoute,
+} as any)
+const PortalRepairsRoute = PortalRepairsRouteImport.update({
+  id: '/repairs',
+  path: '/repairs',
+  getParentRoute: () => PortalRoute,
+} as any)
+const PortalSignupRoute = PortalSignupRouteImport.update({
+  id: '/signup',
+  path: '/signup',
+  getParentRoute: () => PortalRoute,
+} as any)
+const PortalVerifyRoute = PortalVerifyRouteImport.update({
+  id: '/verify',
+  path: '/verify',
+  getParentRoute: () => PortalRoute,
+} as any)
+const PortalWigsRoute = PortalWigsRouteImport.update({
+  id: '/wigs',
+  path: '/wigs',
+  getParentRoute: () => PortalRoute,
+} as any)
+const ReceiptTokenRoute = ReceiptTokenRouteImport.update({
+  id: '/receipt/$token',
+  path: '/receipt/$token',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const DotlovableOauthConsentRoute = DotlovableOauthConsentRouteImport.update({
+  id: '/.lovable/oauth/consent',
+  path: '/.lovable/oauth/consent',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const Char91DotmcpChar93InvokeToolToolRoute =
+  Char91DotmcpChar93InvokeToolToolRouteImport.update({
+    id: '/.mcp/invoke-tool/$tool',
+    path: '/.mcp/invoke-tool/$tool',
     getParentRoute: () => rootRouteImport,
   } as any)
-const Char91DotmcpChar93ListToolsRoute =
-  Char91DotmcpChar93ListToolsRouteImport.update({
-    id: '/.mcp/list-tools',
-    path: '/.mcp/list-tools',
-    getParentRoute: () => rootRouteImport,
+const AuthenticatedBroadcastsIdRoute =
+  AuthenticatedBroadcastsIdRouteImport.update({
+    id: '/broadcasts/$id',
+    path: '/broadcasts/$id',
+    getParentRoute: () => AuthenticatedRoute,
   } as any)
+const AuthenticatedBroadcastsNewRoute =
+  AuthenticatedBroadcastsNewRouteImport.update({
+    id: '/broadcasts/new',
+    path: '/broadcasts/new',
+    getParentRoute: () => AuthenticatedRoute,
+  } as any)
+const AuthenticatedPaymentsIdRoute = AuthenticatedPaymentsIdRouteImport.update({
+  id: '/$id',
+  path: '/$id',
+  getParentRoute: () => AuthenticatedPaymentsRoute,
+} as any)
 const AuthenticatedSettingsIndexRoute =
   AuthenticatedSettingsIndexRouteImport.update({
     id: '/',
     path: '/',
-    getParentRoute: () => AuthenticatedSettingsRoute,
-  } as any)
-const ApiPublicTwilioTestRoute = ApiPublicTwilioTestRouteImport.update({
-  id: '/api/public/twilio-test',
-  path: '/api/public/twilio-test',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const ApiPublicTwilioStatusRoute = ApiPublicTwilioStatusRouteImport.update({
-  id: '/api/public/twilio-status',
-  path: '/api/public/twilio-status',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const ApiPublicTwilioInboundRoute = ApiPublicTwilioInboundRouteImport.update({
-  id: '/api/public/twilio-inbound',
-  path: '/api/public/twilio-inbound',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const ApiPublicSendRemindersRoute = ApiPublicSendRemindersRouteImport.update({
-  id: '/api/public/send-reminders',
-  path: '/api/public/send-reminders',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const ApiPublicResendInboundRoute = ApiPublicResendInboundRouteImport.update({
-  id: '/api/public/resend-inbound',
-  path: '/api/public/resend-inbound',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const ApiPublicResendEventsRoute = ApiPublicResendEventsRouteImport.update({
-  id: '/api/public/resend-events',
-  path: '/api/public/resend-events',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const ApiPublicProcessBroadcastsRoute =
-  ApiPublicProcessBroadcastsRouteImport.update({
-    id: '/api/public/process-broadcasts',
-    path: '/api/public/process-broadcasts',
-    getParentRoute: () => rootRouteImport,
-  } as any)
-const ApiPublicConfirmEmailChangeRoute =
-  ApiPublicConfirmEmailChangeRouteImport.update({
-    id: '/api/public/confirm-email-change',
-    path: '/api/public/confirm-email-change',
-    getParentRoute: () => rootRouteImport,
-  } as any)
-const ApiIntuitTokenizeCardRoute = ApiIntuitTokenizeCardRouteImport.update({
-  id: '/api/intuit/tokenize-card',
-  path: '/api/intuit/tokenize-card',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const ApiIntuitRefundRoute = ApiIntuitRefundRouteImport.update({
-  id: '/api/intuit/refund',
-  path: '/api/intuit/refund',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const ApiIntuitRefreshTokenRoute = ApiIntuitRefreshTokenRouteImport.update({
-  id: '/api/intuit/refresh-token',
-  path: '/api/intuit/refresh-token',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const ApiIntuitConnectRoute = ApiIntuitConnectRouteImport.update({
-  id: '/api/intuit/connect',
-  path: '/api/intuit/connect',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const ApiIntuitChargeCardRoute = ApiIntuitChargeCardRouteImport.update({
-  id: '/api/intuit/charge-card',
-  path: '/api/intuit/charge-card',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const ApiIntuitCallbackRoute = ApiIntuitCallbackRouteImport.update({
-  id: '/api/intuit/callback',
-  path: '/api/intuit/callback',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const AuthenticatedSettingsUsersRoute =
-  AuthenticatedSettingsUsersRouteImport.update({
-    id: '/users',
-    path: '/users',
-    getParentRoute: () => AuthenticatedSettingsRoute,
-  } as any)
-const AuthenticatedSettingsSystemHealthRoute =
-  AuthenticatedSettingsSystemHealthRouteImport.update({
-    id: '/system-health',
-    path: '/system-health',
-    getParentRoute: () => AuthenticatedSettingsRoute,
-  } as any)
-const AuthenticatedSettingsQuickbooksRoute =
-  AuthenticatedSettingsQuickbooksRouteImport.update({
-    id: '/quickbooks',
-    path: '/quickbooks',
-    getParentRoute: () => AuthenticatedSettingsRoute,
-  } as any)
-const AuthenticatedSettingsNotificationsRoute =
-  AuthenticatedSettingsNotificationsRouteImport.update({
-    id: '/notifications',
-    path: '/notifications',
-    getParentRoute: () => AuthenticatedSettingsRoute,
-  } as any)
-const AuthenticatedSettingsClientPortalRoute =
-  AuthenticatedSettingsClientPortalRouteImport.update({
-    id: '/client-portal',
-    path: '/client-portal',
-    getParentRoute: () => AuthenticatedSettingsRoute,
-  } as any)
-const AuthenticatedSettingsCalendarRoute =
-  AuthenticatedSettingsCalendarRouteImport.update({
-    id: '/calendar',
-    path: '/calendar',
     getParentRoute: () => AuthenticatedSettingsRoute,
   } as any)
 const AuthenticatedSettingsAuditLogRoute =
@@ -354,32 +274,122 @@ const AuthenticatedSettingsAuditLogRoute =
     path: '/audit-log',
     getParentRoute: () => AuthenticatedSettingsRoute,
   } as any)
-const AuthenticatedPaymentsIdRoute = AuthenticatedPaymentsIdRouteImport.update({
-  id: '/$id',
-  path: '/$id',
-  getParentRoute: () => AuthenticatedPaymentsRoute,
+const AuthenticatedSettingsCalendarRoute =
+  AuthenticatedSettingsCalendarRouteImport.update({
+    id: '/calendar',
+    path: '/calendar',
+    getParentRoute: () => AuthenticatedSettingsRoute,
+  } as any)
+const AuthenticatedSettingsClientPortalRoute =
+  AuthenticatedSettingsClientPortalRouteImport.update({
+    id: '/client-portal',
+    path: '/client-portal',
+    getParentRoute: () => AuthenticatedSettingsRoute,
+  } as any)
+const AuthenticatedSettingsNotificationsRoute =
+  AuthenticatedSettingsNotificationsRouteImport.update({
+    id: '/notifications',
+    path: '/notifications',
+    getParentRoute: () => AuthenticatedSettingsRoute,
+  } as any)
+const AuthenticatedSettingsQuickbooksRoute =
+  AuthenticatedSettingsQuickbooksRouteImport.update({
+    id: '/quickbooks',
+    path: '/quickbooks',
+    getParentRoute: () => AuthenticatedSettingsRoute,
+  } as any)
+const AuthenticatedSettingsSystemHealthRoute =
+  AuthenticatedSettingsSystemHealthRouteImport.update({
+    id: '/system-health',
+    path: '/system-health',
+    getParentRoute: () => AuthenticatedSettingsRoute,
+  } as any)
+const AuthenticatedSettingsUsersRoute =
+  AuthenticatedSettingsUsersRouteImport.update({
+    id: '/users',
+    path: '/users',
+    getParentRoute: () => AuthenticatedSettingsRoute,
+  } as any)
+const ApiIntuitCallbackRoute = ApiIntuitCallbackRouteImport.update({
+  id: '/api/intuit/callback',
+  path: '/api/intuit/callback',
+  getParentRoute: () => rootRouteImport,
 } as any)
-const AuthenticatedBroadcastsNewRoute =
-  AuthenticatedBroadcastsNewRouteImport.update({
-    id: '/broadcasts/new',
-    path: '/broadcasts/new',
-    getParentRoute: () => AuthenticatedRoute,
-  } as any)
-const AuthenticatedBroadcastsIdRoute =
-  AuthenticatedBroadcastsIdRouteImport.update({
-    id: '/broadcasts/$id',
-    path: '/broadcasts/$id',
-    getParentRoute: () => AuthenticatedRoute,
-  } as any)
-const Char91DotmcpChar93InvokeToolToolRoute =
-  Char91DotmcpChar93InvokeToolToolRouteImport.update({
-    id: '/.mcp/invoke-tool/$tool',
-    path: '/.mcp/invoke-tool/$tool',
+const ApiIntuitChargeCardRoute = ApiIntuitChargeCardRouteImport.update({
+  id: '/api/intuit/charge-card',
+  path: '/api/intuit/charge-card',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ApiIntuitConnectRoute = ApiIntuitConnectRouteImport.update({
+  id: '/api/intuit/connect',
+  path: '/api/intuit/connect',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ApiIntuitRefreshTokenRoute = ApiIntuitRefreshTokenRouteImport.update({
+  id: '/api/intuit/refresh-token',
+  path: '/api/intuit/refresh-token',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ApiIntuitRefundRoute = ApiIntuitRefundRouteImport.update({
+  id: '/api/intuit/refund',
+  path: '/api/intuit/refund',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ApiIntuitTokenizeCardRoute = ApiIntuitTokenizeCardRouteImport.update({
+  id: '/api/intuit/tokenize-card',
+  path: '/api/intuit/tokenize-card',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ApiPublicConfirmEmailChangeRoute =
+  ApiPublicConfirmEmailChangeRouteImport.update({
+    id: '/api/public/confirm-email-change',
+    path: '/api/public/confirm-email-change',
     getParentRoute: () => rootRouteImport,
   } as any)
-const DotlovableOauthConsentRoute = DotlovableOauthConsentRouteImport.update({
-  id: '/.lovable/oauth/consent',
-  path: '/.lovable/oauth/consent',
+const ApiPublicProcessBroadcastsRoute =
+  ApiPublicProcessBroadcastsRouteImport.update({
+    id: '/api/public/process-broadcasts',
+    path: '/api/public/process-broadcasts',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const ApiPublicResendEventsRoute = ApiPublicResendEventsRouteImport.update({
+  id: '/api/public/resend-events',
+  path: '/api/public/resend-events',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ApiPublicResendInboundRoute = ApiPublicResendInboundRouteImport.update({
+  id: '/api/public/resend-inbound',
+  path: '/api/public/resend-inbound',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ApiPublicSendRemindersRoute = ApiPublicSendRemindersRouteImport.update({
+  id: '/api/public/send-reminders',
+  path: '/api/public/send-reminders',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ApiPublicTwilioInboundRoute = ApiPublicTwilioInboundRouteImport.update({
+  id: '/api/public/twilio-inbound',
+  path: '/api/public/twilio-inbound',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ApiPublicTwilioStatusRoute = ApiPublicTwilioStatusRouteImport.update({
+  id: '/api/public/twilio-status',
+  path: '/api/public/twilio-status',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ApiPublicTwilioTestRoute = ApiPublicTwilioTestRouteImport.update({
+  id: '/api/public/twilio-test',
+  path: '/api/public/twilio-test',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const LovableEmailAuthPreviewRoute = LovableEmailAuthPreviewRouteImport.update({
+  id: '/lovable/email/auth/preview',
+  path: '/lovable/email/auth/preview',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const LovableEmailAuthWebhookRoute = LovableEmailAuthWebhookRouteImport.update({
+  id: '/lovable/email/auth/webhook',
+  path: '/lovable/email/auth/webhook',
   getParentRoute: () => rootRouteImport,
 } as any)
 const LovableEmailQueueProcessRoute =
@@ -388,16 +398,6 @@ const LovableEmailQueueProcessRoute =
     path: '/lovable/email/queue/process',
     getParentRoute: () => rootRouteImport,
   } as any)
-const LovableEmailAuthWebhookRoute = LovableEmailAuthWebhookRouteImport.update({
-  id: '/lovable/email/auth/webhook',
-  path: '/lovable/email/auth/webhook',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const LovableEmailAuthPreviewRoute = LovableEmailAuthPreviewRouteImport.update({
-  id: '/lovable/email/auth/preview',
-  path: '/lovable/email/auth/preview',
-  getParentRoute: () => rootRouteImport,
-} as any)
 
 export interface FileRoutesByFullPath {
   '/': typeof AuthenticatedIndexRoute
@@ -814,46 +814,11 @@ export interface RootRouteChildren {
 
 declare module '@tanstack/react-router' {
   interface FileRoutesByPath {
-    '/terms': {
-      id: '/terms'
-      path: '/terms'
-      fullPath: '/terms'
-      preLoaderRoute: typeof TermsRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/reset-password': {
-      id: '/reset-password'
-      path: '/reset-password'
-      fullPath: '/reset-password'
-      preLoaderRoute: typeof ResetPasswordRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/privacy': {
-      id: '/privacy'
-      path: '/privacy'
-      fullPath: '/privacy'
-      preLoaderRoute: typeof PrivacyRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/portal': {
-      id: '/portal'
-      path: '/portal'
-      fullPath: '/portal'
-      preLoaderRoute: typeof PortalRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/mcp': {
-      id: '/mcp'
-      path: '/mcp'
-      fullPath: '/mcp'
-      preLoaderRoute: typeof McpRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/login': {
-      id: '/login'
-      path: '/login'
-      fullPath: '/login'
-      preLoaderRoute: typeof LoginRouteImport
+    '/_authenticated': {
+      id: '/_authenticated'
+      path: ''
+      fullPath: '/'
+      preLoaderRoute: typeof AuthenticatedRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/forgot-password': {
@@ -863,172 +828,46 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof ForgotPasswordRouteImport
       parentRoute: typeof rootRouteImport
     }
-    '/_authenticated': {
-      id: '/_authenticated'
-      path: ''
-      fullPath: '/'
-      preLoaderRoute: typeof AuthenticatedRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/portal/': {
-      id: '/portal/'
-      path: '/'
-      fullPath: '/portal/'
-      preLoaderRoute: typeof PortalIndexRouteImport
-      parentRoute: typeof PortalRoute
-    }
-    '/_authenticated/': {
-      id: '/_authenticated/'
-      path: '/'
-      fullPath: '/'
-      preLoaderRoute: typeof AuthenticatedIndexRouteImport
-      parentRoute: typeof AuthenticatedRoute
-    }
-    '/receipt/$token': {
-      id: '/receipt/$token'
-      path: '/receipt/$token'
-      fullPath: '/receipt/$token'
-      preLoaderRoute: typeof ReceiptTokenRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/portal/wigs': {
-      id: '/portal/wigs'
-      path: '/wigs'
-      fullPath: '/portal/wigs'
-      preLoaderRoute: typeof PortalWigsRouteImport
-      parentRoute: typeof PortalRoute
-    }
-    '/portal/verify': {
-      id: '/portal/verify'
-      path: '/verify'
-      fullPath: '/portal/verify'
-      preLoaderRoute: typeof PortalVerifyRouteImport
-      parentRoute: typeof PortalRoute
-    }
-    '/portal/signup': {
-      id: '/portal/signup'
-      path: '/signup'
-      fullPath: '/portal/signup'
-      preLoaderRoute: typeof PortalSignupRouteImport
-      parentRoute: typeof PortalRoute
-    }
-    '/portal/repairs': {
-      id: '/portal/repairs'
-      path: '/repairs'
-      fullPath: '/portal/repairs'
-      preLoaderRoute: typeof PortalRepairsRouteImport
-      parentRoute: typeof PortalRoute
-    }
-    '/portal/profile': {
-      id: '/portal/profile'
-      path: '/profile'
-      fullPath: '/portal/profile'
-      preLoaderRoute: typeof PortalProfileRouteImport
-      parentRoute: typeof PortalRoute
-    }
-    '/portal/payments': {
-      id: '/portal/payments'
-      path: '/payments'
-      fullPath: '/portal/payments'
-      preLoaderRoute: typeof PortalPaymentsRouteImport
-      parentRoute: typeof PortalRoute
-    }
-    '/portal/messages': {
-      id: '/portal/messages'
-      path: '/messages'
-      fullPath: '/portal/messages'
-      preLoaderRoute: typeof PortalMessagesRouteImport
-      parentRoute: typeof PortalRoute
-    }
-    '/portal/login': {
-      id: '/portal/login'
+    '/login': {
+      id: '/login'
       path: '/login'
-      fullPath: '/portal/login'
-      preLoaderRoute: typeof PortalLoginRouteImport
-      parentRoute: typeof PortalRoute
+      fullPath: '/login'
+      preLoaderRoute: typeof LoginRouteImport
+      parentRoute: typeof rootRouteImport
     }
-    '/portal/appointments': {
-      id: '/portal/appointments'
-      path: '/appointments'
-      fullPath: '/portal/appointments'
-      preLoaderRoute: typeof PortalAppointmentsRouteImport
-      parentRoute: typeof PortalRoute
+    '/mcp': {
+      id: '/mcp'
+      path: '/mcp'
+      fullPath: '/mcp'
+      preLoaderRoute: typeof McpRouteImport
+      parentRoute: typeof rootRouteImport
     }
-    '/_authenticated/workflows': {
-      id: '/_authenticated/workflows'
-      path: '/workflows'
-      fullPath: '/workflows'
-      preLoaderRoute: typeof AuthenticatedWorkflowsRouteImport
-      parentRoute: typeof AuthenticatedRoute
+    '/portal': {
+      id: '/portal'
+      path: '/portal'
+      fullPath: '/portal'
+      preLoaderRoute: typeof PortalRouteImport
+      parentRoute: typeof rootRouteImport
     }
-    '/_authenticated/vendors': {
-      id: '/_authenticated/vendors'
-      path: '/vendors'
-      fullPath: '/vendors'
-      preLoaderRoute: typeof AuthenticatedVendorsRouteImport
-      parentRoute: typeof AuthenticatedRoute
+    '/privacy': {
+      id: '/privacy'
+      path: '/privacy'
+      fullPath: '/privacy'
+      preLoaderRoute: typeof PrivacyRouteImport
+      parentRoute: typeof rootRouteImport
     }
-    '/_authenticated/settings': {
-      id: '/_authenticated/settings'
-      path: '/settings'
-      fullPath: '/settings'
-      preLoaderRoute: typeof AuthenticatedSettingsRouteImport
-      parentRoute: typeof AuthenticatedRoute
+    '/reset-password': {
+      id: '/reset-password'
+      path: '/reset-password'
+      fullPath: '/reset-password'
+      preLoaderRoute: typeof ResetPasswordRouteImport
+      parentRoute: typeof rootRouteImport
     }
-    '/_authenticated/repairs': {
-      id: '/_authenticated/repairs'
-      path: '/repairs'
-      fullPath: '/repairs'
-      preLoaderRoute: typeof AuthenticatedRepairsRouteImport
-      parentRoute: typeof AuthenticatedRoute
-    }
-    '/_authenticated/profile': {
-      id: '/_authenticated/profile'
-      path: '/profile'
-      fullPath: '/profile'
-      preLoaderRoute: typeof AuthenticatedProfileRouteImport
-      parentRoute: typeof AuthenticatedRoute
-    }
-    '/_authenticated/payments': {
-      id: '/_authenticated/payments'
-      path: '/payments'
-      fullPath: '/payments'
-      preLoaderRoute: typeof AuthenticatedPaymentsRouteImport
-      parentRoute: typeof AuthenticatedRoute
-    }
-    '/_authenticated/inventory': {
-      id: '/_authenticated/inventory'
-      path: '/inventory'
-      fullPath: '/inventory'
-      preLoaderRoute: typeof AuthenticatedInventoryRouteImport
-      parentRoute: typeof AuthenticatedRoute
-    }
-    '/_authenticated/inbox': {
-      id: '/_authenticated/inbox'
-      path: '/inbox'
-      fullPath: '/inbox'
-      preLoaderRoute: typeof AuthenticatedInboxRouteImport
-      parentRoute: typeof AuthenticatedRoute
-    }
-    '/_authenticated/clients': {
-      id: '/_authenticated/clients'
-      path: '/clients'
-      fullPath: '/clients'
-      preLoaderRoute: typeof AuthenticatedClientsRouteImport
-      parentRoute: typeof AuthenticatedRoute
-    }
-    '/_authenticated/appointments': {
-      id: '/_authenticated/appointments'
-      path: '/appointments'
-      fullPath: '/appointments'
-      preLoaderRoute: typeof AuthenticatedAppointmentsRouteImport
-      parentRoute: typeof AuthenticatedRoute
-    }
-    '/.well-known/oauth-protected-resource': {
-      id: '/.well-known/oauth-protected-resource'
-      path: '/.well-known/oauth-protected-resource'
-      fullPath: '/.well-known/oauth-protected-resource'
-      preLoaderRoute: typeof Char91DotwellKnownChar93OauthProtectedResourceRouteImport
+    '/terms': {
+      id: '/terms'
+      path: '/terms'
+      fullPath: '/terms'
+      preLoaderRoute: typeof TermsRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/.mcp/list-tools': {
@@ -1038,186 +877,165 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof Char91DotmcpChar93ListToolsRouteImport
       parentRoute: typeof rootRouteImport
     }
-    '/_authenticated/settings/': {
-      id: '/_authenticated/settings/'
+    '/.well-known/oauth-protected-resource': {
+      id: '/.well-known/oauth-protected-resource'
+      path: '/.well-known/oauth-protected-resource'
+      fullPath: '/.well-known/oauth-protected-resource'
+      preLoaderRoute: typeof Char91DotwellKnownChar93OauthProtectedResourceRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/_authenticated/': {
+      id: '/_authenticated/'
       path: '/'
-      fullPath: '/settings/'
-      preLoaderRoute: typeof AuthenticatedSettingsIndexRouteImport
-      parentRoute: typeof AuthenticatedSettingsRoute
-    }
-    '/api/public/twilio-test': {
-      id: '/api/public/twilio-test'
-      path: '/api/public/twilio-test'
-      fullPath: '/api/public/twilio-test'
-      preLoaderRoute: typeof ApiPublicTwilioTestRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/api/public/twilio-status': {
-      id: '/api/public/twilio-status'
-      path: '/api/public/twilio-status'
-      fullPath: '/api/public/twilio-status'
-      preLoaderRoute: typeof ApiPublicTwilioStatusRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/api/public/twilio-inbound': {
-      id: '/api/public/twilio-inbound'
-      path: '/api/public/twilio-inbound'
-      fullPath: '/api/public/twilio-inbound'
-      preLoaderRoute: typeof ApiPublicTwilioInboundRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/api/public/send-reminders': {
-      id: '/api/public/send-reminders'
-      path: '/api/public/send-reminders'
-      fullPath: '/api/public/send-reminders'
-      preLoaderRoute: typeof ApiPublicSendRemindersRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/api/public/resend-inbound': {
-      id: '/api/public/resend-inbound'
-      path: '/api/public/resend-inbound'
-      fullPath: '/api/public/resend-inbound'
-      preLoaderRoute: typeof ApiPublicResendInboundRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/api/public/resend-events': {
-      id: '/api/public/resend-events'
-      path: '/api/public/resend-events'
-      fullPath: '/api/public/resend-events'
-      preLoaderRoute: typeof ApiPublicResendEventsRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/api/public/process-broadcasts': {
-      id: '/api/public/process-broadcasts'
-      path: '/api/public/process-broadcasts'
-      fullPath: '/api/public/process-broadcasts'
-      preLoaderRoute: typeof ApiPublicProcessBroadcastsRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/api/public/confirm-email-change': {
-      id: '/api/public/confirm-email-change'
-      path: '/api/public/confirm-email-change'
-      fullPath: '/api/public/confirm-email-change'
-      preLoaderRoute: typeof ApiPublicConfirmEmailChangeRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/api/intuit/tokenize-card': {
-      id: '/api/intuit/tokenize-card'
-      path: '/api/intuit/tokenize-card'
-      fullPath: '/api/intuit/tokenize-card'
-      preLoaderRoute: typeof ApiIntuitTokenizeCardRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/api/intuit/refund': {
-      id: '/api/intuit/refund'
-      path: '/api/intuit/refund'
-      fullPath: '/api/intuit/refund'
-      preLoaderRoute: typeof ApiIntuitRefundRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/api/intuit/refresh-token': {
-      id: '/api/intuit/refresh-token'
-      path: '/api/intuit/refresh-token'
-      fullPath: '/api/intuit/refresh-token'
-      preLoaderRoute: typeof ApiIntuitRefreshTokenRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/api/intuit/connect': {
-      id: '/api/intuit/connect'
-      path: '/api/intuit/connect'
-      fullPath: '/api/intuit/connect'
-      preLoaderRoute: typeof ApiIntuitConnectRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/api/intuit/charge-card': {
-      id: '/api/intuit/charge-card'
-      path: '/api/intuit/charge-card'
-      fullPath: '/api/intuit/charge-card'
-      preLoaderRoute: typeof ApiIntuitChargeCardRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/api/intuit/callback': {
-      id: '/api/intuit/callback'
-      path: '/api/intuit/callback'
-      fullPath: '/api/intuit/callback'
-      preLoaderRoute: typeof ApiIntuitCallbackRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/_authenticated/settings/users': {
-      id: '/_authenticated/settings/users'
-      path: '/users'
-      fullPath: '/settings/users'
-      preLoaderRoute: typeof AuthenticatedSettingsUsersRouteImport
-      parentRoute: typeof AuthenticatedSettingsRoute
-    }
-    '/_authenticated/settings/system-health': {
-      id: '/_authenticated/settings/system-health'
-      path: '/system-health'
-      fullPath: '/settings/system-health'
-      preLoaderRoute: typeof AuthenticatedSettingsSystemHealthRouteImport
-      parentRoute: typeof AuthenticatedSettingsRoute
-    }
-    '/_authenticated/settings/quickbooks': {
-      id: '/_authenticated/settings/quickbooks'
-      path: '/quickbooks'
-      fullPath: '/settings/quickbooks'
-      preLoaderRoute: typeof AuthenticatedSettingsQuickbooksRouteImport
-      parentRoute: typeof AuthenticatedSettingsRoute
-    }
-    '/_authenticated/settings/notifications': {
-      id: '/_authenticated/settings/notifications'
-      path: '/notifications'
-      fullPath: '/settings/notifications'
-      preLoaderRoute: typeof AuthenticatedSettingsNotificationsRouteImport
-      parentRoute: typeof AuthenticatedSettingsRoute
-    }
-    '/_authenticated/settings/client-portal': {
-      id: '/_authenticated/settings/client-portal'
-      path: '/client-portal'
-      fullPath: '/settings/client-portal'
-      preLoaderRoute: typeof AuthenticatedSettingsClientPortalRouteImport
-      parentRoute: typeof AuthenticatedSettingsRoute
-    }
-    '/_authenticated/settings/calendar': {
-      id: '/_authenticated/settings/calendar'
-      path: '/calendar'
-      fullPath: '/settings/calendar'
-      preLoaderRoute: typeof AuthenticatedSettingsCalendarRouteImport
-      parentRoute: typeof AuthenticatedSettingsRoute
-    }
-    '/_authenticated/settings/audit-log': {
-      id: '/_authenticated/settings/audit-log'
-      path: '/audit-log'
-      fullPath: '/settings/audit-log'
-      preLoaderRoute: typeof AuthenticatedSettingsAuditLogRouteImport
-      parentRoute: typeof AuthenticatedSettingsRoute
-    }
-    '/_authenticated/payments/$id': {
-      id: '/_authenticated/payments/$id'
-      path: '/$id'
-      fullPath: '/payments/$id'
-      preLoaderRoute: typeof AuthenticatedPaymentsIdRouteImport
-      parentRoute: typeof AuthenticatedPaymentsRoute
-    }
-    '/_authenticated/broadcasts/new': {
-      id: '/_authenticated/broadcasts/new'
-      path: '/broadcasts/new'
-      fullPath: '/broadcasts/new'
-      preLoaderRoute: typeof AuthenticatedBroadcastsNewRouteImport
+      fullPath: '/'
+      preLoaderRoute: typeof AuthenticatedIndexRouteImport
       parentRoute: typeof AuthenticatedRoute
     }
-    '/_authenticated/broadcasts/$id': {
-      id: '/_authenticated/broadcasts/$id'
-      path: '/broadcasts/$id'
-      fullPath: '/broadcasts/$id'
-      preLoaderRoute: typeof AuthenticatedBroadcastsIdRouteImport
+    '/_authenticated/appointments': {
+      id: '/_authenticated/appointments'
+      path: '/appointments'
+      fullPath: '/appointments'
+      preLoaderRoute: typeof AuthenticatedAppointmentsRouteImport
       parentRoute: typeof AuthenticatedRoute
     }
-    '/.mcp/invoke-tool/$tool': {
-      id: '/.mcp/invoke-tool/$tool'
-      path: '/.mcp/invoke-tool/$tool'
-      fullPath: '/.mcp/invoke-tool/$tool'
-      preLoaderRoute: typeof Char91DotmcpChar93InvokeToolToolRouteImport
+    '/_authenticated/clients': {
+      id: '/_authenticated/clients'
+      path: '/clients'
+      fullPath: '/clients'
+      preLoaderRoute: typeof AuthenticatedClientsRouteImport
+      parentRoute: typeof AuthenticatedRoute
+    }
+    '/_authenticated/inbox': {
+      id: '/_authenticated/inbox'
+      path: '/inbox'
+      fullPath: '/inbox'
+      preLoaderRoute: typeof AuthenticatedInboxRouteImport
+      parentRoute: typeof AuthenticatedRoute
+    }
+    '/_authenticated/inventory': {
+      id: '/_authenticated/inventory'
+      path: '/inventory'
+      fullPath: '/inventory'
+      preLoaderRoute: typeof AuthenticatedInventoryRouteImport
+      parentRoute: typeof AuthenticatedRoute
+    }
+    '/_authenticated/payments': {
+      id: '/_authenticated/payments'
+      path: '/payments'
+      fullPath: '/payments'
+      preLoaderRoute: typeof AuthenticatedPaymentsRouteImport
+      parentRoute: typeof AuthenticatedRoute
+    }
+    '/_authenticated/profile': {
+      id: '/_authenticated/profile'
+      path: '/profile'
+      fullPath: '/profile'
+      preLoaderRoute: typeof AuthenticatedProfileRouteImport
+      parentRoute: typeof AuthenticatedRoute
+    }
+    '/_authenticated/repairs': {
+      id: '/_authenticated/repairs'
+      path: '/repairs'
+      fullPath: '/repairs'
+      preLoaderRoute: typeof AuthenticatedRepairsRouteImport
+      parentRoute: typeof AuthenticatedRoute
+    }
+    '/_authenticated/settings': {
+      id: '/_authenticated/settings'
+      path: '/settings'
+      fullPath: '/settings'
+      preLoaderRoute: typeof AuthenticatedSettingsRouteImport
+      parentRoute: typeof AuthenticatedRoute
+    }
+    '/_authenticated/vendors': {
+      id: '/_authenticated/vendors'
+      path: '/vendors'
+      fullPath: '/vendors'
+      preLoaderRoute: typeof AuthenticatedVendorsRouteImport
+      parentRoute: typeof AuthenticatedRoute
+    }
+    '/_authenticated/workflows': {
+      id: '/_authenticated/workflows'
+      path: '/workflows'
+      fullPath: '/workflows'
+      preLoaderRoute: typeof AuthenticatedWorkflowsRouteImport
+      parentRoute: typeof AuthenticatedRoute
+    }
+    '/portal/': {
+      id: '/portal/'
+      path: '/'
+      fullPath: '/portal/'
+      preLoaderRoute: typeof PortalIndexRouteImport
+      parentRoute: typeof PortalRoute
+    }
+    '/portal/appointments': {
+      id: '/portal/appointments'
+      path: '/appointments'
+      fullPath: '/portal/appointments'
+      preLoaderRoute: typeof PortalAppointmentsRouteImport
+      parentRoute: typeof PortalRoute
+    }
+    '/portal/login': {
+      id: '/portal/login'
+      path: '/login'
+      fullPath: '/portal/login'
+      preLoaderRoute: typeof PortalLoginRouteImport
+      parentRoute: typeof PortalRoute
+    }
+    '/portal/messages': {
+      id: '/portal/messages'
+      path: '/messages'
+      fullPath: '/portal/messages'
+      preLoaderRoute: typeof PortalMessagesRouteImport
+      parentRoute: typeof PortalRoute
+    }
+    '/portal/payments': {
+      id: '/portal/payments'
+      path: '/payments'
+      fullPath: '/portal/payments'
+      preLoaderRoute: typeof PortalPaymentsRouteImport
+      parentRoute: typeof PortalRoute
+    }
+    '/portal/profile': {
+      id: '/portal/profile'
+      path: '/profile'
+      fullPath: '/portal/profile'
+      preLoaderRoute: typeof PortalProfileRouteImport
+      parentRoute: typeof PortalRoute
+    }
+    '/portal/repairs': {
+      id: '/portal/repairs'
+      path: '/repairs'
+      fullPath: '/portal/repairs'
+      preLoaderRoute: typeof PortalRepairsRouteImport
+      parentRoute: typeof PortalRoute
+    }
+    '/portal/signup': {
+      id: '/portal/signup'
+      path: '/signup'
+      fullPath: '/portal/signup'
+      preLoaderRoute: typeof PortalSignupRouteImport
+      parentRoute: typeof PortalRoute
+    }
+    '/portal/verify': {
+      id: '/portal/verify'
+      path: '/verify'
+      fullPath: '/portal/verify'
+      preLoaderRoute: typeof PortalVerifyRouteImport
+      parentRoute: typeof PortalRoute
+    }
+    '/portal/wigs': {
+      id: '/portal/wigs'
+      path: '/wigs'
+      fullPath: '/portal/wigs'
+      preLoaderRoute: typeof PortalWigsRouteImport
+      parentRoute: typeof PortalRoute
+    }
+    '/receipt/$token': {
+      id: '/receipt/$token'
+      path: '/receipt/$token'
+      fullPath: '/receipt/$token'
+      preLoaderRoute: typeof ReceiptTokenRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/.lovable/oauth/consent': {
@@ -1227,11 +1045,193 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof DotlovableOauthConsentRouteImport
       parentRoute: typeof rootRouteImport
     }
-    '/lovable/email/queue/process': {
-      id: '/lovable/email/queue/process'
-      path: '/lovable/email/queue/process'
-      fullPath: '/lovable/email/queue/process'
-      preLoaderRoute: typeof LovableEmailQueueProcessRouteImport
+    '/.mcp/invoke-tool/$tool': {
+      id: '/.mcp/invoke-tool/$tool'
+      path: '/.mcp/invoke-tool/$tool'
+      fullPath: '/.mcp/invoke-tool/$tool'
+      preLoaderRoute: typeof Char91DotmcpChar93InvokeToolToolRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/_authenticated/broadcasts/$id': {
+      id: '/_authenticated/broadcasts/$id'
+      path: '/broadcasts/$id'
+      fullPath: '/broadcasts/$id'
+      preLoaderRoute: typeof AuthenticatedBroadcastsIdRouteImport
+      parentRoute: typeof AuthenticatedRoute
+    }
+    '/_authenticated/broadcasts/new': {
+      id: '/_authenticated/broadcasts/new'
+      path: '/broadcasts/new'
+      fullPath: '/broadcasts/new'
+      preLoaderRoute: typeof AuthenticatedBroadcastsNewRouteImport
+      parentRoute: typeof AuthenticatedRoute
+    }
+    '/_authenticated/payments/$id': {
+      id: '/_authenticated/payments/$id'
+      path: '/$id'
+      fullPath: '/payments/$id'
+      preLoaderRoute: typeof AuthenticatedPaymentsIdRouteImport
+      parentRoute: typeof AuthenticatedPaymentsRoute
+    }
+    '/_authenticated/settings/': {
+      id: '/_authenticated/settings/'
+      path: '/'
+      fullPath: '/settings/'
+      preLoaderRoute: typeof AuthenticatedSettingsIndexRouteImport
+      parentRoute: typeof AuthenticatedSettingsRoute
+    }
+    '/_authenticated/settings/audit-log': {
+      id: '/_authenticated/settings/audit-log'
+      path: '/audit-log'
+      fullPath: '/settings/audit-log'
+      preLoaderRoute: typeof AuthenticatedSettingsAuditLogRouteImport
+      parentRoute: typeof AuthenticatedSettingsRoute
+    }
+    '/_authenticated/settings/calendar': {
+      id: '/_authenticated/settings/calendar'
+      path: '/calendar'
+      fullPath: '/settings/calendar'
+      preLoaderRoute: typeof AuthenticatedSettingsCalendarRouteImport
+      parentRoute: typeof AuthenticatedSettingsRoute
+    }
+    '/_authenticated/settings/client-portal': {
+      id: '/_authenticated/settings/client-portal'
+      path: '/client-portal'
+      fullPath: '/settings/client-portal'
+      preLoaderRoute: typeof AuthenticatedSettingsClientPortalRouteImport
+      parentRoute: typeof AuthenticatedSettingsRoute
+    }
+    '/_authenticated/settings/notifications': {
+      id: '/_authenticated/settings/notifications'
+      path: '/notifications'
+      fullPath: '/settings/notifications'
+      preLoaderRoute: typeof AuthenticatedSettingsNotificationsRouteImport
+      parentRoute: typeof AuthenticatedSettingsRoute
+    }
+    '/_authenticated/settings/quickbooks': {
+      id: '/_authenticated/settings/quickbooks'
+      path: '/quickbooks'
+      fullPath: '/settings/quickbooks'
+      preLoaderRoute: typeof AuthenticatedSettingsQuickbooksRouteImport
+      parentRoute: typeof AuthenticatedSettingsRoute
+    }
+    '/_authenticated/settings/system-health': {
+      id: '/_authenticated/settings/system-health'
+      path: '/system-health'
+      fullPath: '/settings/system-health'
+      preLoaderRoute: typeof AuthenticatedSettingsSystemHealthRouteImport
+      parentRoute: typeof AuthenticatedSettingsRoute
+    }
+    '/_authenticated/settings/users': {
+      id: '/_authenticated/settings/users'
+      path: '/users'
+      fullPath: '/settings/users'
+      preLoaderRoute: typeof AuthenticatedSettingsUsersRouteImport
+      parentRoute: typeof AuthenticatedSettingsRoute
+    }
+    '/api/intuit/callback': {
+      id: '/api/intuit/callback'
+      path: '/api/intuit/callback'
+      fullPath: '/api/intuit/callback'
+      preLoaderRoute: typeof ApiIntuitCallbackRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/api/intuit/charge-card': {
+      id: '/api/intuit/charge-card'
+      path: '/api/intuit/charge-card'
+      fullPath: '/api/intuit/charge-card'
+      preLoaderRoute: typeof ApiIntuitChargeCardRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/api/intuit/connect': {
+      id: '/api/intuit/connect'
+      path: '/api/intuit/connect'
+      fullPath: '/api/intuit/connect'
+      preLoaderRoute: typeof ApiIntuitConnectRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/api/intuit/refresh-token': {
+      id: '/api/intuit/refresh-token'
+      path: '/api/intuit/refresh-token'
+      fullPath: '/api/intuit/refresh-token'
+      preLoaderRoute: typeof ApiIntuitRefreshTokenRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/api/intuit/refund': {
+      id: '/api/intuit/refund'
+      path: '/api/intuit/refund'
+      fullPath: '/api/intuit/refund'
+      preLoaderRoute: typeof ApiIntuitRefundRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/api/intuit/tokenize-card': {
+      id: '/api/intuit/tokenize-card'
+      path: '/api/intuit/tokenize-card'
+      fullPath: '/api/intuit/tokenize-card'
+      preLoaderRoute: typeof ApiIntuitTokenizeCardRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/api/public/confirm-email-change': {
+      id: '/api/public/confirm-email-change'
+      path: '/api/public/confirm-email-change'
+      fullPath: '/api/public/confirm-email-change'
+      preLoaderRoute: typeof ApiPublicConfirmEmailChangeRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/api/public/process-broadcasts': {
+      id: '/api/public/process-broadcasts'
+      path: '/api/public/process-broadcasts'
+      fullPath: '/api/public/process-broadcasts'
+      preLoaderRoute: typeof ApiPublicProcessBroadcastsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/api/public/resend-events': {
+      id: '/api/public/resend-events'
+      path: '/api/public/resend-events'
+      fullPath: '/api/public/resend-events'
+      preLoaderRoute: typeof ApiPublicResendEventsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/api/public/resend-inbound': {
+      id: '/api/public/resend-inbound'
+      path: '/api/public/resend-inbound'
+      fullPath: '/api/public/resend-inbound'
+      preLoaderRoute: typeof ApiPublicResendInboundRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/api/public/send-reminders': {
+      id: '/api/public/send-reminders'
+      path: '/api/public/send-reminders'
+      fullPath: '/api/public/send-reminders'
+      preLoaderRoute: typeof ApiPublicSendRemindersRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/api/public/twilio-inbound': {
+      id: '/api/public/twilio-inbound'
+      path: '/api/public/twilio-inbound'
+      fullPath: '/api/public/twilio-inbound'
+      preLoaderRoute: typeof ApiPublicTwilioInboundRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/api/public/twilio-status': {
+      id: '/api/public/twilio-status'
+      path: '/api/public/twilio-status'
+      fullPath: '/api/public/twilio-status'
+      preLoaderRoute: typeof ApiPublicTwilioStatusRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/api/public/twilio-test': {
+      id: '/api/public/twilio-test'
+      path: '/api/public/twilio-test'
+      fullPath: '/api/public/twilio-test'
+      preLoaderRoute: typeof ApiPublicTwilioTestRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/lovable/email/auth/preview': {
+      id: '/lovable/email/auth/preview'
+      path: '/lovable/email/auth/preview'
+      fullPath: '/lovable/email/auth/preview'
+      preLoaderRoute: typeof LovableEmailAuthPreviewRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/lovable/email/auth/webhook': {
@@ -1241,11 +1241,11 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof LovableEmailAuthWebhookRouteImport
       parentRoute: typeof rootRouteImport
     }
-    '/lovable/email/auth/preview': {
-      id: '/lovable/email/auth/preview'
-      path: '/lovable/email/auth/preview'
-      fullPath: '/lovable/email/auth/preview'
-      preLoaderRoute: typeof LovableEmailAuthPreviewRouteImport
+    '/lovable/email/queue/process': {
+      id: '/lovable/email/queue/process'
+      path: '/lovable/email/queue/process'
+      fullPath: '/lovable/email/queue/process'
+      preLoaderRoute: typeof LovableEmailQueueProcessRouteImport
       parentRoute: typeof rootRouteImport
     }
   }
