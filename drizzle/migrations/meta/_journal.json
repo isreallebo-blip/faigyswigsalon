@@ -8,6 +8,13 @@
       "when": 1796215576943,
       "tag": "0000_pin_move_to_dlq_search_path",
       "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "7",
+      "when": 1796215722611,
+      "tag": "0001_pin_email_queue_search_path",
+      "breakpoints": true
     }
   ]
 }
